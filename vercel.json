@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/lattes-logo-oficial.svg",
+      "destination": "/lattes-logo-oficial.svg"
+    },
+    {
       "source": "/lattes",
       "destination": "/lattes.html"
     },
