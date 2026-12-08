@@ -1,6 +1,18 @@
 {
   "rewrites": [
     {
+      "source": "/lattes",
+      "destination": "/lattes.html"
+    },
+    {
+      "source": "/lattes/",
+      "destination": "/lattes.html"
+    },
+    {
+      "source": "/lattes.html",
+      "destination": "/lattes.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
